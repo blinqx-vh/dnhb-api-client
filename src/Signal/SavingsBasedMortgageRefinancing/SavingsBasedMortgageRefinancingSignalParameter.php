@@ -33,8 +33,8 @@ final class SavingsBasedMortgageRefinancingSignalParameter implements GetParamet
      * @param int $limit
      */
     public function __construct(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     )

@@ -48,9 +48,9 @@ final class ForSaleSignalParameter implements GetParameterInterface
      * @throws ApiClientInvalidArgumentException
      */
     public function __construct(
-        ForSaleStatus $status = null,
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?ForSaleStatus $status = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     )

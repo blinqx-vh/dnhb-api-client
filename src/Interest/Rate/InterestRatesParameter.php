@@ -117,19 +117,19 @@ final class InterestRatesParameter implements GetParameterInterface
      */
     public function __construct(
         int $mortgageProviderId,
-        int $labelId = null,
-        int $productId = null,
+        ?int $labelId,
+        ?int $productId,
         AvailableForType $availableFor,
         bool $nhg,
-        int $loanToValuePercentage = null,
+        ?int $loanToValuePercentage,
         bool $bestInterestOnly,
-        int $period = null,
+        ?int $period,
         bool $onlyUseIncludedLabels,
         SortInterestRatesByType $sortBy,
         SortDirectionType $sortDirection,
         int $page = 0,
         int $limit = 25,
-        MortgageType $repaymentType = null
+        ?MortgageType $repaymentType = null
     ) {
         if (!in_array($availableFor->getValue(), $this->supportedAvailablilityTypes, true)) {
             throw new ApiClientInvalidArgumentException(

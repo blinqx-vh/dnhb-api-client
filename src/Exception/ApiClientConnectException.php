@@ -30,8 +30,8 @@ class ApiClientConnectException extends ApiClientException
     public function __construct(
         $message,
         RequestInterface $request,
-        ResponseInterface $response = null,
-        Exception $previous = null
+        ?ResponseInterface $response = null,
+        ?Exception $previous = null
     ) {
         parent::__construct($message, 0, $previous);
 

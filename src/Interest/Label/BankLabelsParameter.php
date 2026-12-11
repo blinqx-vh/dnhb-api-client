@@ -100,15 +100,15 @@ class BankLabelsParameter implements GetParameterInterface
      * @throws ApiClientInvalidArgumentException
      */
     public function __construct(
-        int $mortgageProviderId = null,
-        int $productId = null,
-        MortgageType $mortgageType = null,
-        AvailableForType $availableFor = null,
-        bool $nhg = null,
-        float $ltv = null,
-        int $period = null,
-        bool $onlyUseIncludedLabels = null,
-        float $maxLtv = null,
+        ?int $mortgageProviderId = null,
+        ?int $productId = null,
+        ?MortgageType $mortgageType = null,
+        ?AvailableForType $availableFor = null,
+        ?bool $nhg = null,
+        ?float $ltv = null,
+        ?int $period = null,
+        ?bool $onlyUseIncludedLabels = null,
+        ?float $maxLtv = null,
         int $page = 0,
         int $limit = 25
     ) {

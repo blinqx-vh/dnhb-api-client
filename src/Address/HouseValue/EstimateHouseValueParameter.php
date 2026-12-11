@@ -16,7 +16,7 @@ final class EstimateHouseValueParameter implements GetParameterInterface
     /** @var string|null */
     private $houseNumberAddition;
 
-    public function __construct(string $postalcode, int $houseNumber, string $houseNumberAddition = null)
+    public function __construct(string $postalcode, int $houseNumber, ?string $houseNumberAddition = null)
     {
         $this->postalcode = $postalcode;
         $this->houseNumber = $houseNumber;

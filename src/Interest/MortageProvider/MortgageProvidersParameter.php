@@ -100,15 +100,15 @@ class MortgageProvidersParameter implements GetParameterInterface
      * @throws ApiClientInvalidArgumentException
      */
     public function __construct(
-        int $mortgageProviderId = null,
-        int $labelId = null,
-        int $productId = null,
-        MortgageType $mortgageType = null,
-        AvailableForType $availableFor = null,
-        bool $nhg = null,
-        float $ltv = null,
-        int $period = null,
-        bool $onlyUseIncludedLabels = null,
+        ?int $mortgageProviderId = null,
+        ?int $labelId = null,
+        ?int $productId = null,
+        ?MortgageType $mortgageType = null,
+        ?AvailableForType $availableFor = null,
+        ?bool $nhg = null,
+        ?float $ltv = null,
+        ?int $period = null,
+        ?bool $onlyUseIncludedLabels = null,
         int $page = 0,
         int $limit = 25
     ) {

@@ -50,11 +50,11 @@ final class Interest extends AbstractModule
      */
     public function getInterestRates(
         int $mortgageProviderId,
-        int $labelId = null,
-        int $productId = null,
+        ?int $labelId,
+        ?int $productId,
         AvailableForType $availableFor,
         bool $nhg,
-        int $loanToValuePercentage = null,
+        ?int $loanToValuePercentage,
         bool $bestInterestOnly,
         $period,
         bool $onlyUseIncludedLabels,
@@ -62,7 +62,7 @@ final class Interest extends AbstractModule
         SortDirectionType $sortDirection,
         int $page = 0,
         int $limit = 25,
-        MortgageType $repaymentType = null
+        ?MortgageType $repaymentType = null
     ): array
     {
         $parameter = new InterestRatesParameter(
@@ -106,15 +106,15 @@ final class Interest extends AbstractModule
      * @throws \Dnhb\ApiClient\Exception\ApiClientConnectException
      */
     public function getBankLabels(
-        int $mortgageProvider = null,
-        int $product = null,
-        MortgageType $mortgageType = null,
-        AvailableForType $availableFor = null,
-        bool $nhg = null,
-        float $ltv = null,
-        int $period = null,
-        bool $onlyUseIncludedLabels = null,
-        float $maxLtv = null,
+        ?int $mortgageProvider = null,
+        ?int $product = null,
+        ?MortgageType $mortgageType = null,
+        ?AvailableForType $availableFor = null,
+        ?bool $nhg = null,
+        ?float $ltv = null,
+        ?int $period = null,
+        ?bool $onlyUseIncludedLabels = null,
+        ?float $maxLtv = null,
         int $page = 0,
         int $limit = 25
     ): array {
@@ -156,15 +156,15 @@ final class Interest extends AbstractModule
      * @throws \Dnhb\ApiClient\Exception\ApiClientConnectException
      */
     public function getMortgageProviders(
-        int $mortgageProviderId = null,
-        int $labelId = null,
-        int $productId = null,
-        MortgageType $mortgageType = null,
-        AvailableForType $availableFor = null,
-        bool $nhg = null,
-        float $ltv = null,
-        int $period = null,
-        bool $onlyUseIncludedLabels = null,
+        ?int $mortgageProviderId = null,
+        ?int $labelId = null,
+        ?int $productId = null,
+        ?MortgageType $mortgageType = null,
+        ?AvailableForType $availableFor = null,
+        ?bool $nhg = null,
+        ?float $ltv = null,
+        ?int $period = null,
+        ?bool $onlyUseIncludedLabels = null,
         int $page = 0,
         int $limit = 25
     ): array {
@@ -205,15 +205,15 @@ final class Interest extends AbstractModule
      * @throws \GuzzleHttp\Exception\GuzzleException
      */
     public function getLabelProducts(
-        int $mortgageProviderId = null,
-        int $labelId = null,
-        int $productId = null,
-        MortgageType $mortgageType = null,
-        AvailableForType $availableFor = null,
-        bool $nhg = null,
-        float $ltv = null,
-        int $period = null,
-        bool $onlyUseIncludedLabels = null,
+        ?int $mortgageProviderId = null,
+        ?int $labelId = null,
+        ?int $productId = null,
+        ?MortgageType $mortgageType = null,
+        ?AvailableForType $availableFor = null,
+        ?bool $nhg = null,
+        ?float $ltv = null,
+        ?int $period = null,
+        ?bool $onlyUseIncludedLabels = null,
         int $page = 0,
         int $limit = 25
     ): array {

@@ -42,8 +42,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getRefinancingSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array {
@@ -69,8 +69,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getConinuationSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array
@@ -97,8 +97,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getLifeInsurenaceSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array
@@ -125,8 +125,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getSavingsBasedMortgageRefinancingSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array
@@ -155,9 +155,9 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getForSaleSignals(
-        ForSaleStatus $status = null,
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?ForSaleStatus $status = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array
@@ -185,8 +185,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getRiskClassReductionSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array
@@ -213,8 +213,8 @@ final class Signal extends AbstractModule
      * @throws GuzzleException
      */
     public function getClientDossierCompletenessSignals(
-        DateTime $newSince = null,
-        DateTime $updatedSince = null,
+        ?DateTime $newSince = null,
+        ?DateTime $updatedSince = null,
         int $page = 0,
         int $limit = 25
     ): array

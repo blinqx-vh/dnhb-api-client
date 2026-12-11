@@ -43,7 +43,7 @@ final class PaymentLoanpartParameter
         MortgageType $type,
         float $amount,
         int $durationInMonths,
-        array $fixedRatePeriods = null
+        ?array $fixedRatePeriods = null
     ) {
         if (!in_array($type->getValue(), $this->supportedTypes, true)) {
             throw new ApiClientInvalidArgumentException(

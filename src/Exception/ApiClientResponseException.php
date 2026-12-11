@@ -30,10 +30,10 @@ final class ApiClientResponseException extends ApiClientException
      */
     public function __construct(
         $message = null,
-        RequestInterface $request = null,
-        ResponseInterface $response = null,
+        ?RequestInterface $request = null,
+        ?ResponseInterface $response = null,
         $code = null,
-        Exception $previous = null
+        ?Exception $previous = null
     ) {
         $this->request = $request;
         $this->response = $response;

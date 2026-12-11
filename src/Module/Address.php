@@ -34,12 +34,12 @@ final class Address extends AbstractModule
      * @throws \GuzzleHttp\Exception\GuzzleException
      */
     public function getAddress(
-        string $street = null,
-        string $city = null,
-        string $postalcode = null,
-        string $houseNumber = null,
-        int $page = null,
-        int $limit = null
+        ?string $street = null,
+        ?string $city = null,
+        ?string $postalcode = null,
+        ?string $houseNumber = null,
+        ?int $page = null,
+        ?int $limit = null
     ) {
         $addressParameter = new AddressParameter(
             $street,
@@ -71,13 +71,13 @@ final class Address extends AbstractModule
      * @throws \GuzzleHttp\Exception\GuzzleException
      */
     public function getAddressOptions(
-        string $street = null,
-        string $city = null,
-        string $postalcode = null,
-        string $houseNumber = null,
+        ?string $street,
+        ?string $city,
+        ?string $postalcode,
+        ?string $houseNumber,
         string $field,
-        int $page = null,
-        int $limit = null
+        ?int $page = null,
+        ?int $limit = null
     ) {
         $addressOptionParameter = new AddressOptionParameter(
             $street,
@@ -103,7 +103,7 @@ final class Address extends AbstractModule
     public function getEstimateHouseValue(
         string $postalcode,
         int $houseNumber,
-        string $houseNumberAddition = null
+        ?string $houseNumberAddition = null
     ) {
         return $this->client->send(new EstimateHouseValueRequest(new EstimateHouseValueParameter(
             $postalcode,

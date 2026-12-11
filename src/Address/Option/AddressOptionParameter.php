@@ -66,10 +66,10 @@ class AddressOptionParameter implements GetParameterInterface
      * @throws ApiClientInvalidArgumentException
      */
     public function __construct(
-        string $street = null,
-        string $city = null,
-        string $postalcode = null,
-        string $houseNumber = null,
+        ?string $street,
+        ?string $city,
+        ?string $postalcode,
+        ?string $houseNumber,
         string $field,
         int $page = 0,
         int $limit = 25

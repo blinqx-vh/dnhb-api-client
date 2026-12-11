@@ -46,10 +46,10 @@ class AddressParameter implements GetParameterInterface
      * @param int         $limit
      */
     public function __construct(
-        string $street = null,
-        string $city = null,
-        string $postalcode = null,
-        string $houseNumber = null,
+        ?string $street = null,
+        ?string $city = null,
+        ?string $postalcode = null,
+        ?string $houseNumber = null,
         int $page = 0,
         int $limit = 25
     ) {

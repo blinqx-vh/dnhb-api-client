@@ -8,6 +8,7 @@ use Dnhb\ApiClient\Client;
 use Dnhb\ApiClient\Contract\AbstractGetApiRequest;
 use Dnhb\ApiClient\Contract\AuthInterface;
 use Dnhb\ApiClient\Exception\ApiClientConnectException;
+use Dnhb\ApiClient\Exception\ApiClientInvalidArgumentException;
 use Dnhb\ApiClient\Exception\ApiClientResponseException;
 use Dnhb\ApiClient\Request\WithArrayResult;
 use GuzzleHttp\Exception\ConnectException;
@@ -46,6 +47,19 @@ final class ClientAuthTest extends TestCase
         $request = $this->history[0]['request'];
         self::assertSame(self::AUTH_VALUE, $request->getHeaderLine('x-api-key'));
         self::assertSame('custom', $request->getHeaderLine('X-Custom'));
+    }
+
+    public function testWhitespaceAroundTheApiKeyIsRemoved(): void
+    {
+        self::assertSame(self::AUTH_VALUE, Auth::apiKey(self::AUTH_VALUE . "\n")->getValue());
+    }
+
+    public function testApiKeyWithAControlCharacterIsRejected(): void
+    {
+        $this->expectException(ApiClientInvalidArgumentException::class);
+        $this->expectExceptionMessageMatches('/^The API key contains invalid characters$/');
+
+        Auth::apiKey("fake\nvalue");
     }
 
     public function testTokenIsSentAsQueryParameter(): void

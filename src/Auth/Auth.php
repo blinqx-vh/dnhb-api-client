@@ -4,6 +4,7 @@ declare(strict_types = 1);
 namespace Dnhb\ApiClient\Auth;
 
 use Dnhb\ApiClient\Contract\AuthInterface;
+use Dnhb\ApiClient\Exception\ApiClientInvalidArgumentException;
 
 /**
  * Class Auth
@@ -33,9 +34,16 @@ final class Auth implements AuthInterface
      * @param string $apiKey
      *
      * @return AuthInterface
+     * @throws ApiClientInvalidArgumentException
      */
     public static function apiKey(string $apiKey): AuthInterface
     {
+        $apiKey = trim($apiKey);
+
+        if (preg_match('/[\x00-\x1F\x7F]/', $apiKey) === 1) {
+            throw new ApiClientInvalidArgumentException('The API key contains invalid characters');
+        }
+
         return new self(self::TYPE_APIKEY, $apiKey);
     }
 

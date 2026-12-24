@@ -64,7 +64,6 @@ final class MortgageProvidersTest extends ApiClientTestCase
                     'onlyUseIncludedLabels=false',
                     'page=1',
                     'limit=250',
-                    'api_key=key',
                 ]
             )
         );

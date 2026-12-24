@@ -59,7 +59,7 @@ class PaymentTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/calculation/v1/mortgage/payment',
-            'api_key=key'
+            ''
         );
     }
 

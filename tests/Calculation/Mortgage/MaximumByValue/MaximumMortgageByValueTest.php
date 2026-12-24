@@ -29,7 +29,6 @@ class MaximumMortgageByValueTest extends ApiClientTestCase
                 '&',
                 [
                     'objectvalue=100000',
-                    'api_key=key',
                 ]
             )
         );

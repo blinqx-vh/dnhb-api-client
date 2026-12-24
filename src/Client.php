@@ -18,6 +18,8 @@ use GuzzleHttp\Exception\ConnectException;
  */
 class Client
 {
+    private const API_KEY_HEADER = 'x-api-key';
+
     /** @var ClientInterface */
     private $client;
     /** @var AuthInterface */
@@ -49,9 +51,14 @@ class Client
     {
         $requestParams = $request->getRequestParams();
 
-        $requestParams[$this->auth->getKey()] = $this->auth->getValue();
+        $usesApiKey = $this->auth->getKey() === AuthInterface::TYPE_APIKEY;
+
+        if (!$usesApiKey) {
+            $requestParams[$this->auth->getKey()] = $this->auth->getValue();
+        }
+
         $paramString = http_build_query($requestParams);
-        $url = "{$this->host}/{$request->getBaseUrl()}?{$paramString}";
+        $url = "{$this->host}/{$request->getBaseUrl()}" . ($paramString === '' ? '' : "?{$paramString}");
         $method = $request->getMethod();
 
         try {
@@ -61,6 +68,10 @@ class Client
                 ],
                 $request->getOptions()
             );
+            if ($usesApiKey) {
+                // Set after the merge, so the request options cannot drop it.
+                $params['headers'][self::API_KEY_HEADER] = $this->auth->getValue();
+            }
             $response = $this->client->request($method, $url, $params);
             $responseBody = $response->getBody()->getContents();
 

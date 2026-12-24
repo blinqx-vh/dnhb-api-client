@@ -25,7 +25,7 @@ final class ConstructionAddedValueTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::GET,
             '/calculation/v1/regulation/construction-added-value',
-            'api_key=key'
+            ''
         );
     }
 }

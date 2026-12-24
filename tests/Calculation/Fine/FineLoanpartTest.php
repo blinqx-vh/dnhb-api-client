@@ -53,7 +53,6 @@ final class FineLoanpartTest extends ApiClientTestCase
                     'refinancingDate=2020-10-10',
                     'presentDayInterest=2.15',
                     'fineFreePercentage=10',
-                    'api_key=key',
                 ]
             )
         );

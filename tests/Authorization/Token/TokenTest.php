@@ -25,7 +25,7 @@ final class TokenTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::GET,
             '/auth/v1/token',
-            'api_key=key'
+            ''
         );
     }
 }

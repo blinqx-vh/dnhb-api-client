@@ -30,7 +30,6 @@ final class AOWDateTest extends ApiClientTestCase
                 '&',
                 [
                     'dateOfBirth=1980-01-01',
-                    'api_key=key',
                 ]
             )
         );

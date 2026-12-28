@@ -51,7 +51,7 @@ final class ClientAuthTest extends TestCase
 
     public function testWhitespaceAroundTheApiKeyIsRemoved(): void
     {
-        self::assertSame(self::AUTH_VALUE, Auth::apiKey(self::AUTH_VALUE . "\n")->getValue());
+        self::assertSame(self::AUTH_VALUE, Auth::apiKey(" " . self::AUTH_VALUE . "\n")->getValue());
     }
 
     public function testApiKeyWithAControlCharacterIsRejected(): void

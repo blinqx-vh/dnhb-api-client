@@ -66,7 +66,6 @@ final class BankLabelsTest extends ApiClientTestCase
                     'onlyUseIncludedLabels=false',
                     'page=1',
                     'limit=100',
-                    'api_key=key',
                 ]
             )
         );

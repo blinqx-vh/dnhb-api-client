@@ -22,7 +22,7 @@ final class MHDNTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/mhdn/insert',
-            'api_key=key'
+            ''
         );
     }
 }

@@ -66,6 +66,7 @@ abstract class ApiClientTestCase extends TestCase
         self::assertSame($method, $this->getExecutedRequest()->getMethod());
         self::assertSame($path, $this->getExecutedRequest()->getUri()->getPath());
         self::assertSame($query, $this->getExecutedRequest()->getUri()->getQuery());
+        self::assertSame('key', $this->getExecutedRequest()->getHeaderLine('x-api-key'));
     }
 
     /**

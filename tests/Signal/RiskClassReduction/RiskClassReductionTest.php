@@ -58,7 +58,6 @@ final class RiskClassReductionTest extends ApiClientTestCase
                     'limit=100',
                     'new-since=2018-01-01T00%3A00%3A00%2B00%3A00',
                     'updated-since=2018-01-01T00%3A00%3A00%2B00%3A00',
-                    'api_key=key',
                 ]
             )
         );

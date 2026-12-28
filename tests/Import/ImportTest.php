@@ -57,7 +57,7 @@ final class ImportTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/insert',
-            'api_key=key'
+            ''
         );
     }
 
@@ -142,7 +142,7 @@ final class ImportTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/insert',
-            'api_key=key'
+            ''
         );
     }
 
@@ -207,7 +207,7 @@ final class ImportTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/insert',
-            'api_key=key'
+            ''
         );
     }
 
@@ -250,7 +250,7 @@ final class ImportTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/insert',
-            'api_key=key'
+            ''
         );
     }
 
@@ -296,7 +296,7 @@ final class ImportTest extends ApiClientTestCase
         $this->assertRequestInContainer(
             Method::POST,
             '/client/v1/import/insert',
-            'api_key=key'
+            ''
         );
     }
 

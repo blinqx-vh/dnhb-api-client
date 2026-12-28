@@ -84,7 +84,6 @@ final class InterestRateTest extends ApiClientTestCase
                     'sortDirection=ASC',
                     'page=1',
                     'limit=25',
-                    'api_key=key',
                 ]
             )
         );
@@ -159,7 +158,6 @@ final class InterestRateTest extends ApiClientTestCase
                     'sortDirection=ASC',
                     'page=1',
                     'limit=25',
-                    'api_key=key',
                 ]
             )
         );

@@ -67,7 +67,6 @@ final class ForSaleTest extends ApiClientTestCase
                     'new-since=2018-01-01T00%3A00%3A00%2B00%3A00',
                     'updated-since=2018-01-01T00%3A00%3A00%2B00%3A00',
                     'status=FOR_SALE',
-                    'api_key=key',
                 ]
             )
         );
